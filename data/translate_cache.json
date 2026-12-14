@@ -1429,5 +1429,20 @@
  "KeygraphHQ/shannon": "这是一个用 AI 检查网站和接口安全漏洞的工具，能分析代码并实际验证攻击是否可行。",
  "p-e-w/heretic": "这是一个无需重新训练就能修改语言模型行为的工具，可减少审查、降低废话和迎合，让 AI 回答更符合需要。",
  "thesysdev/openui": "这是一个让 AI 生成界面的开放标准，让 AI 不只是回文字，还能生成可点击的操作界面。",
- "yc-software/qm": "这是一个供团队多人协作使用 AI 助手的工具，让大家能一起管理和使用 AI 代理完成任务。"
+ "yc-software/qm": "这是一个供团队多人协作使用 AI 助手的工具，让大家能一起管理和使用 AI 代理完成任务。",
+ "microsoft/TokenEconomizer": "微软出品的小工具，能根据经验自动帮你控制用AI写代码时的花费，避免账单失控。",
+ "MustacheCase/zanadir": "一个免费的安全检查工具，能找出你软件流水线里漏掉的安全检查，以及那些永远不会报错的无效检查。",
+ "ffxfnet/mcp": "让AI能直接管理位于加拿大蒙特利尔的云服务器、数据库、网络、防火墙和GitHub运行环境。",
+ "study8677/repobrain": "给AI编程助手一份本地代码地图，一次查询就能看清多个项目之间如何互相调用，普通人也能让AI看懂自己的项目。",
+ "ichikuruma22-star/agent-hub": "一个桌面应用，把所有AI工具集中放进一个私密房间，一键配置35款应用、被@时自动唤醒、还能看代码改动。",
+ "51bodila/all-uncensored-ai": "一条命令就能在自己的电脑或手机上装好一个没有内容限制的AI，它会自动挑出最适合你设备的最好模型。",
+ "JackUait/blok": "把你在Notion里熟悉的编辑器搬进你自己的应用里。",
+ "withoneai/forkable-searchable": "让你自己的AI在一个地方搜索你用到的邮件、日历、文档、聊天和客户资料，数据归你所有。",
+ "notinferred/keypaste": "一个存在你本地的密码管理器，用KeePass文件保管密钥，运行应用不用写配置文件，AI想用密钥得先经你批准。",
+ "ACE-Music/ACE-Music-V1-Flash": "在自己电脑上把一段文字变成一首完整的歌，而且生成速度比播放还快。",
+ "langbot-app/LangBot": "让AI直接在你的聊天软件里干活，支持Discord、Slack、LINE、Telegram、企业微信等平台。",
+ "RinDig/icm-architect": "一个AI助手技能，帮你把任何想法、流程或问题整理成一套有条理的文件夹工作区。",
+ "BitterSecurity/Decepticon": "一个用于安全攻防演练的自主黑客AI助手。",
+ "forcedotcom/sf-skills": "Salesforce官方整理的AI技能包，帮你更省事地在他们的平台上搭建应用。",
+ "xtool-org/xtool": "不用苹果电脑也能构建和发布iOS应用的跨平台工具，Linux、Windows和Mac都能用。"
 }
